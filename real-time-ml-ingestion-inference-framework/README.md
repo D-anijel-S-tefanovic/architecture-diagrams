@@ -4,8 +4,8 @@
 pipelines, leading to inaccurate real-time predictions and inefficient marketing ad spend.
 
 **Solution:** 
-- Optimized marketing ad spend by 20% through an architected streaming inference system that eliminated training-serving skew via unified signal ingestion and feature engineering.
-- Established a hybrid on-prem-to-cloud pipeline using AWS SageMaker to deploy and expose model endpoints.
+- Optimized marketing ad spend by 20% through the implementation of a streaming inference system that eliminated training-serving skew via unified signal ingestion and feature engineering.
+- Established a hybrid on-premises-to-cloud pipeline using AWS SageMaker to deploy and expose model endpoints.
 - Leveraged AWS Glue (PySpark) and Apache Airflow for feature engineering and persistent storage in AWS ElastiCache (Redis OSS).
 - Engineered a high-throughput Python model-serving layer containerized via Docker on AWS EKS/Fargate, maintaining sub-second latency for synchronized feature retrieval and real-time model querying.
 
